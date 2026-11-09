@@ -79,7 +79,7 @@ The table below details every build combination that is currently run in CI.
 | Scarthgap | renesas-image-minimal | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2h | uname | Yes |
 | Scarthgap | renesas-image-minimal | CIP SLTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2h | uname | Yes |
 | Scarthgap | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2h | uname<br>sdk-hello | Yes |
-| Scarthgap | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | hihope-rzg2h | uname | Yes |
+| Scarthgap | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | hihope-rzg2h | uname | Yes |
 | Scarthgap | renesas-image-minimal | Mainline | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname | Yes |
 | Scarthgap | renesas-image-minimal | LTS v6.6 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname | Yes |
 | Scarthgap | renesas-image-minimal | LTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname | Yes |
@@ -88,7 +88,7 @@ The table below details every build combination that is currently run in CI.
 | Scarthgap | renesas-image-minimal | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname | Yes |
 | Scarthgap | renesas-image-minimal | CIP SLTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname | Yes |
 | Scarthgap | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname<br>sdk-hello | Yes |
-| Scarthgap | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | hihope-rzg2m | uname | Yes |
+| Scarthgap | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | hihope-rzg2m | uname | Yes |
 | Scarthgap | renesas-image-minimal | Mainline | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname | Yes |
 | Scarthgap | renesas-image-minimal | LTS v6.6 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname | Yes |
 | Scarthgap | renesas-image-minimal | LTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname | Yes |
@@ -97,7 +97,7 @@ The table below details every build combination that is currently run in CI.
 | Scarthgap | renesas-image-minimal | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname | Yes |
 | Scarthgap | renesas-image-minimal | CIP SLTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname | Yes |
 | Scarthgap | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname<br>sdk-hello | Yes |
-| Scarthgap | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | hihope-rzg2n | uname | Yes |
+| Scarthgap | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | hihope-rzg2n | uname | Yes |
 | Scarthgap | renesas-image-minimal | Mainline | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname | Yes |
 | Scarthgap | renesas-image-minimal | LTS v6.6 | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname | Yes |
 | Scarthgap | renesas-image-minimal | LTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname | Yes |
@@ -106,59 +106,59 @@ The table below details every build combination that is currently run in CI.
 | Scarthgap | renesas-image-minimal | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname | Yes |
 | Scarthgap | renesas-image-minimal | CIP SLTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname | Yes |
 | Scarthgap | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname<br>sdk-hello | Yes |
-| Scarthgap | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | ek874 | uname | Yes |
-| Scarthgap | renesas-image-minimal | Mainline | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-minimal | LTS v6.6 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-minimal | LTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-minimal | LTS v6.18 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname<br>sdk-hello | Yes |
-| Scarthgap | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-demo | Mainline | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-demo | LTS v6.6 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-demo | LTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-demo | LTS v6.18 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-demo | CIP SLTS v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-demo | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-demo | CIP SLTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-demo | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-minimal | Mainline | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-minimal | LTS v6.6 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-minimal | LTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-minimal | LTS v6.18 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname<br>sdk-hello | Yes |
-| Scarthgap | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-demo | Mainline | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-demo | LTS v6.6 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-demo | LTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-demo | LTS v6.18 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-demo | CIP SLTS v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-demo | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-demo | CIP SLTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-demo | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-minimal | Mainline | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Scarthgap | renesas-image-minimal | LTS v6.6 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Scarthgap | renesas-image-minimal | LTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Scarthgap | renesas-image-minimal | LTS v6.18 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Scarthgap | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Scarthgap | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Scarthgap | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Scarthgap | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname<br>sdk-hello | Yes |
-| Scarthgap | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Scarthgap | renesas-image-minimal | Mainline | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Scarthgap | renesas-image-minimal | LTS v6.6 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Scarthgap | renesas-image-minimal | LTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Scarthgap | renesas-image-minimal | LTS v6.18 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Scarthgap | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Scarthgap | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Scarthgap | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Scarthgap | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname<br>sdk-hello | Yes |
-| Scarthgap | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
+| Scarthgap | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | ek874 | uname | Yes |
+| Scarthgap | renesas-image-minimal | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Scarthgap | renesas-image-minimal | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Scarthgap | renesas-image-minimal | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Scarthgap | renesas-image-minimal | LTS v6.18 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Scarthgap | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Scarthgap | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Scarthgap | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Scarthgap | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname<br>sdk-hello | Yes |
+| Scarthgap | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Scarthgap | renesas-image-demo | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Scarthgap | renesas-image-demo | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Scarthgap | renesas-image-demo | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Scarthgap | renesas-image-demo | LTS v6.18 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Scarthgap | renesas-image-demo | CIP SLTS v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Scarthgap | renesas-image-demo | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Scarthgap | renesas-image-demo | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Scarthgap | renesas-image-demo | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Scarthgap | renesas-image-minimal | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Scarthgap | renesas-image-minimal | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Scarthgap | renesas-image-minimal | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Scarthgap | renesas-image-minimal | LTS v6.18 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Scarthgap | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Scarthgap | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Scarthgap | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Scarthgap | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname<br>sdk-hello | Yes |
+| Scarthgap | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Scarthgap | renesas-image-demo | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Scarthgap | renesas-image-demo | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Scarthgap | renesas-image-demo | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Scarthgap | renesas-image-demo | LTS v6.18 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Scarthgap | renesas-image-demo | CIP SLTS v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Scarthgap | renesas-image-demo | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Scarthgap | renesas-image-demo | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Scarthgap | renesas-image-demo | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Scarthgap | renesas-image-minimal | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Scarthgap | renesas-image-minimal | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Scarthgap | renesas-image-minimal | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Scarthgap | renesas-image-minimal | LTS v6.18 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Scarthgap | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Scarthgap | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Scarthgap | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Scarthgap | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname<br>sdk-hello | Yes |
+| Scarthgap | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Scarthgap | renesas-image-minimal | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Scarthgap | renesas-image-minimal | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Scarthgap | renesas-image-minimal | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Scarthgap | renesas-image-minimal | LTS v6.18 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Scarthgap | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Scarthgap | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Scarthgap | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Scarthgap | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname<br>sdk-hello | Yes |
+| Scarthgap | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
 | Scarthgap | renesas-image-minimal | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | rzv2h-evk | uname | Yes |
 | Scarthgap | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | rzv2h-evk | uname | Yes |
 | Scarthgap | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | rzv2h-evk | uname | Yes |
@@ -172,7 +172,7 @@ The table below details every build combination that is currently run in CI.
 | Wrynose | renesas-image-minimal | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2h | uname | Yes |
 | Wrynose | renesas-image-minimal | CIP SLTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2h | uname | Yes |
 | Wrynose | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2h | uname<br>sdk-hello | Yes |
-| Wrynose | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | hihope-rzg2h | uname | Yes |
+| Wrynose | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | hihope-rzg2h | uname | Yes |
 | Wrynose | renesas-image-minimal | Mainline | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname | Yes |
 | Wrynose | renesas-image-minimal | LTS v6.6 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname | Yes |
 | Wrynose | renesas-image-minimal | LTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname | Yes |
@@ -181,7 +181,7 @@ The table below details every build combination that is currently run in CI.
 | Wrynose | renesas-image-minimal | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname | Yes |
 | Wrynose | renesas-image-minimal | CIP SLTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname | Yes |
 | Wrynose | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname<br>sdk-hello | Yes |
-| Wrynose | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | hihope-rzg2m | uname | Yes |
+| Wrynose | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | hihope-rzg2m | uname | Yes |
 | Wrynose | renesas-image-minimal | Mainline | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname | Yes |
 | Wrynose | renesas-image-minimal | LTS v6.6 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname | Yes |
 | Wrynose | renesas-image-minimal | LTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname | Yes |
@@ -190,7 +190,7 @@ The table below details every build combination that is currently run in CI.
 | Wrynose | renesas-image-minimal | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname | Yes |
 | Wrynose | renesas-image-minimal | CIP SLTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname | Yes |
 | Wrynose | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname<br>sdk-hello | Yes |
-| Wrynose | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | hihope-rzg2n | uname | Yes |
+| Wrynose | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | hihope-rzg2n | uname | Yes |
 | Wrynose | renesas-image-minimal | Mainline | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname | Yes |
 | Wrynose | renesas-image-minimal | LTS v6.6 | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname | Yes |
 | Wrynose | renesas-image-minimal | LTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname | Yes |
@@ -199,43 +199,43 @@ The table below details every build combination that is currently run in CI.
 | Wrynose | renesas-image-minimal | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname | Yes |
 | Wrynose | renesas-image-minimal | CIP SLTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname | Yes |
 | Wrynose | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname<br>sdk-hello | Yes |
-| Wrynose | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | ek874 | uname | Yes |
-| Wrynose | renesas-image-minimal | Mainline | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Wrynose | renesas-image-minimal | LTS v6.6 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Wrynose | renesas-image-minimal | LTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Wrynose | renesas-image-minimal | LTS v6.18 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Wrynose | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Wrynose | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Wrynose | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Wrynose | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname<br>sdk-hello | Yes |
-| Wrynose | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Wrynose | renesas-image-minimal | Mainline | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Wrynose | renesas-image-minimal | LTS v6.6 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Wrynose | renesas-image-minimal | LTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Wrynose | renesas-image-minimal | LTS v6.18 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Wrynose | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Wrynose | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Wrynose | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Wrynose | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname<br>sdk-hello | Yes |
-| Wrynose | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Wrynose | renesas-image-minimal | Mainline | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Wrynose | renesas-image-minimal | LTS v6.6 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Wrynose | renesas-image-minimal | LTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Wrynose | renesas-image-minimal | LTS v6.18 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Wrynose | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Wrynose | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Wrynose | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Wrynose | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname<br>sdk-hello | Yes |
-| Wrynose | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Wrynose | renesas-image-minimal | Mainline | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Wrynose | renesas-image-minimal | LTS v6.6 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Wrynose | renesas-image-minimal | LTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Wrynose | renesas-image-minimal | LTS v6.18 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Wrynose | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Wrynose | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Wrynose | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Wrynose | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname<br>sdk-hello | Yes |
-| Wrynose | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
+| Wrynose | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | ek874 | uname | Yes |
+| Wrynose | renesas-image-minimal | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Wrynose | renesas-image-minimal | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Wrynose | renesas-image-minimal | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Wrynose | renesas-image-minimal | LTS v6.18 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Wrynose | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Wrynose | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Wrynose | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Wrynose | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname<br>sdk-hello | Yes |
+| Wrynose | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Wrynose | renesas-image-minimal | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Wrynose | renesas-image-minimal | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Wrynose | renesas-image-minimal | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Wrynose | renesas-image-minimal | LTS v6.18 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Wrynose | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Wrynose | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Wrynose | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Wrynose | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname<br>sdk-hello | Yes |
+| Wrynose | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Wrynose | renesas-image-minimal | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Wrynose | renesas-image-minimal | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Wrynose | renesas-image-minimal | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Wrynose | renesas-image-minimal | LTS v6.18 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Wrynose | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Wrynose | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Wrynose | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Wrynose | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname<br>sdk-hello | Yes |
+| Wrynose | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Wrynose | renesas-image-minimal | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Wrynose | renesas-image-minimal | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Wrynose | renesas-image-minimal | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Wrynose | renesas-image-minimal | LTS v6.18 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Wrynose | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Wrynose | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Wrynose | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Wrynose | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname<br>sdk-hello | Yes |
+| Wrynose | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
 | Wrynose | renesas-image-minimal | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | rzv2h-evk | uname | Yes |
 | Wrynose | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | rzv2h-evk | uname | Yes |
 | Wrynose | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | rzv2h-evk | uname | Yes |
@@ -249,7 +249,7 @@ The table below details every build combination that is currently run in CI.
 | Blacksail | renesas-image-minimal | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2h | uname | Yes |
 | Blacksail | renesas-image-minimal | CIP SLTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2h | uname | Yes |
 | Blacksail | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2h | uname<br>sdk-hello | Yes |
-| Blacksail | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | hihope-rzg2h | uname | Yes |
+| Blacksail | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | hihope-rzg2h | uname | Yes |
 | Blacksail | renesas-image-minimal | Mainline | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname | Yes |
 | Blacksail | renesas-image-minimal | LTS v6.6 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname | Yes |
 | Blacksail | renesas-image-minimal | LTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname | Yes |
@@ -258,7 +258,7 @@ The table below details every build combination that is currently run in CI.
 | Blacksail | renesas-image-minimal | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname | Yes |
 | Blacksail | renesas-image-minimal | CIP SLTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname | Yes |
 | Blacksail | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2m | uname<br>sdk-hello | Yes |
-| Blacksail | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | hihope-rzg2m | uname | Yes |
+| Blacksail | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | hihope-rzg2m | uname | Yes |
 | Blacksail | renesas-image-minimal | Mainline | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname | Yes |
 | Blacksail | renesas-image-minimal | LTS v6.6 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname | Yes |
 | Blacksail | renesas-image-minimal | LTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname | Yes |
@@ -267,7 +267,7 @@ The table below details every build combination that is currently run in CI.
 | Blacksail | renesas-image-minimal | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname | Yes |
 | Blacksail | renesas-image-minimal | CIP SLTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname | Yes |
 | Blacksail | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | hihope-rzg2n | uname<br>sdk-hello | Yes |
-| Blacksail | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | hihope-rzg2n | uname | Yes |
+| Blacksail | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | hihope-rzg2n | uname | Yes |
 | Blacksail | renesas-image-minimal | Mainline | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname | Yes |
 | Blacksail | renesas-image-minimal | LTS v6.6 | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname | Yes |
 | Blacksail | renesas-image-minimal | LTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname | Yes |
@@ -276,43 +276,43 @@ The table below details every build combination that is currently run in CI.
 | Blacksail | renesas-image-minimal | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname | Yes |
 | Blacksail | renesas-image-minimal | CIP SLTS v6.12 | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname | Yes |
 | Blacksail | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Mainline v2023.10 | Mainline v2.9.0 | ek874 | uname<br>sdk-hello | Yes |
-| Blacksail | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | ek874 | uname | Yes |
-| Blacksail | renesas-image-minimal | Mainline | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Blacksail | renesas-image-minimal | LTS v6.6 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Blacksail | renesas-image-minimal | LTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Blacksail | renesas-image-minimal | LTS v6.18 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Blacksail | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Blacksail | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Blacksail | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Blacksail | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname<br>sdk-hello | Yes |
-| Blacksail | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2l | uname | Yes |
-| Blacksail | renesas-image-minimal | Mainline | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Blacksail | renesas-image-minimal | LTS v6.6 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Blacksail | renesas-image-minimal | LTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Blacksail | renesas-image-minimal | LTS v6.18 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Blacksail | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Blacksail | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Blacksail | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Blacksail | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname<br>sdk-hello | Yes |
-| Blacksail | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2lc | uname | Yes |
-| Blacksail | renesas-image-minimal | Mainline | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Blacksail | renesas-image-minimal | LTS v6.6 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Blacksail | renesas-image-minimal | LTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Blacksail | renesas-image-minimal | LTS v6.18 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Blacksail | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Blacksail | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Blacksail | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Blacksail | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname<br>sdk-hello | Yes |
-| Blacksail | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzg2ul | uname | Yes |
-| Blacksail | renesas-image-minimal | Mainline | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Blacksail | renesas-image-minimal | LTS v6.6 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Blacksail | renesas-image-minimal | LTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Blacksail | renesas-image-minimal | LTS v6.18 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Blacksail | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Blacksail | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Blacksail | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
-| Blacksail | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname<br>sdk-hello | Yes |
-| Blacksail | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2021.10 | Renesas BSP v2.9.0 | smarc-rzv2l | uname | Yes |
+| Blacksail | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | ek874 | uname | Yes |
+| Blacksail | renesas-image-minimal | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Blacksail | renesas-image-minimal | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Blacksail | renesas-image-minimal | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Blacksail | renesas-image-minimal | LTS v6.18 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Blacksail | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Blacksail | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Blacksail | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Blacksail | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname<br>sdk-hello | Yes |
+| Blacksail | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
+| Blacksail | renesas-image-minimal | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Blacksail | renesas-image-minimal | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Blacksail | renesas-image-minimal | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Blacksail | renesas-image-minimal | LTS v6.18 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Blacksail | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Blacksail | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Blacksail | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Blacksail | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname<br>sdk-hello | Yes |
+| Blacksail | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
+| Blacksail | renesas-image-minimal | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Blacksail | renesas-image-minimal | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Blacksail | renesas-image-minimal | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Blacksail | renesas-image-minimal | LTS v6.18 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Blacksail | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Blacksail | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Blacksail | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Blacksail | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname<br>sdk-hello | Yes |
+| Blacksail | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
+| Blacksail | renesas-image-minimal | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Blacksail | renesas-image-minimal | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Blacksail | renesas-image-minimal | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Blacksail | renesas-image-minimal | LTS v6.18 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Blacksail | renesas-image-minimal | CIP SLTS v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Blacksail | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Blacksail | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
+| Blacksail | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname<br>sdk-hello | Yes |
+| Blacksail | renesas-image-minimal | Renesas BSP v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzv2l | uname | Yes |
 | Blacksail | renesas-image-minimal | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | rzv2h-evk | uname | Yes |
 | Blacksail | renesas-image-minimal | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | rzv2h-evk | uname | Yes |
 | Blacksail | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | rzv2h-evk | uname | Yes |

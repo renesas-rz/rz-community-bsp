@@ -1,6 +1,6 @@
 require u-boot-renesas.inc
 
-COMPATIBLE_MACHINE = "rzv2h-evk"
+COMPATIBLE_MACHINE = "(rzg2h-family|rzg2l-family|rzv2h-family)"
 
 DEPENDS += "gnutls-native"
 

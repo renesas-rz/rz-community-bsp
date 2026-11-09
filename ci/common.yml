@@ -197,77 +197,77 @@ push-to-github:
 
 .build-g2h-family-bsp: &build-g2h-family-bsp
     # kernel: renesas-5.10
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/renesas-5.10.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/renesas-5.10.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="renesas-5.10"
     - *copy-output
 
 .build-g2l-family-mainline: &build-g2l-family-mainline
     # Mainline bootloaders do not support this family yet
     # kernel: mainline
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/mainline.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/mainline.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="mainline"
     - *copy-output
 
 .build-g2l-family-lts-66: &build-g2l-family-lts-66
     # Mainline bootloaders do not support this family yet
     # kernel: lts-6.6
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/lts-6.6.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/lts-6.6.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="lts-6.6"
     - *copy-output
 
 .build-g2l-family-lts-612: &build-g2l-family-lts-612
     # Mainline bootloaders do not support this family yet
     # kernel: lts-6.12
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/lts-6.12.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/lts-6.12.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="lts-6.12"
     - *copy-output
 
 .build-g2l-family-lts-618: &build-g2l-family-lts-618
     # Mainline bootloaders do not support this family yet
     # kernel: lts-6.18
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/lts-6.18.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/lts-6.18.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="lts-6.18"
     - *copy-output
 
 .build-g2l-family-cip-510: &build-g2l-family-cip-510
     # kernel: cip-5.10
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/cip-5.10.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/cip-5.10.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="cip-5.10"
     - *copy-output
 
 .build-g2l-family-cip-61: &build-g2l-family-cip-61
     # kernel: cip-6.1
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/cip-6.1.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/cip-6.1.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="cip-6.1"
     - *copy-output
 
 .build-g2l-family-cip-612: &build-g2l-family-cip-612
     # kernel: cip-6.12
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/cip-6.12.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/cip-6.12.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="cip-6.12"
     - *copy-output
 
 .build-g2l-family-bsp: &build-g2l-family-bsp
     # kernel: renesas-5.10
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/renesas-5.10.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/renesas-5.10.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="renesas-5.10"
     - *copy-output
 
