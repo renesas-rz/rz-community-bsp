@@ -1,0 +1,13 @@
+- deploy:
+    timeout:
+      minutes: 10
+    to: flasher
+    images:
+      fw_ini:
+        url: PLACEHOLDER_FW_INI_URL
+      fw:
+        url: PLACEHOLDER_FW_URL
+      bl2:
+        url: PLACEHOLDER_BL2_URL
+      fip:
+        url: PLACEHOLDER_FIP_URL

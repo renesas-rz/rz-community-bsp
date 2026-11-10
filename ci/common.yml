@@ -118,6 +118,7 @@ push-to-github:
     - cp -L build/tmp/deploy/images/${CI_BITBAKE_MACHINE}/${FW} ${BUILD_OUTPUT_DIR} || true
     - cp -L build/tmp/deploy/images/${CI_BITBAKE_MACHINE}/trusted-firmware-a*/${BL2} ${BUILD_OUTPUT_DIR} || true
     - cp -L build/tmp/deploy/images/${CI_BITBAKE_MACHINE}/trusted-firmware-a*/${FIP} ${BUILD_OUTPUT_DIR} || true
+    - cp -L build/tmp/deploy/images/${CI_BITBAKE_MACHINE}/trusted-firmware-a*/${FW_INI} ${BUILD_OUTPUT_DIR} || true
     - cp -L build/tmp/deploy/images/${CI_BITBAKE_MACHINE}/trusted-firmware-a*/${SA0} ${BUILD_OUTPUT_DIR} || true
     - cp -L build/tmp/deploy/images/${CI_BITBAKE_MACHINE}/trusted-firmware-a*/${SA6} ${BUILD_OUTPUT_DIR} || true
     - cp -L build/tmp/deploy/images/${CI_BITBAKE_MACHINE}/trusted-firmware-a*/${BL31} ${BUILD_OUTPUT_DIR} || true
@@ -546,28 +547,28 @@ push-to-github:
     CI_BITBAKE_MACHINE: smarc-rzg2l
     CI_KAS_MACHINE: kas/machine/smarc-rzg2l.yml
     LAVACLI_IDENTITY: magma
-    FLASH_TEMPLATE: flash-fip.yaml
+    FLASH_TEMPLATE: flash-fip-ini.yaml
 
 .smarc-rzg2lc:
   variables:
     CI_BITBAKE_MACHINE: smarc-rzg2lc
     CI_KAS_MACHINE: kas/machine/smarc-rzg2lc.yml
     LAVACLI_IDENTITY: magma
-    FLASH_TEMPLATE: flash-fip.yaml
+    FLASH_TEMPLATE: flash-fip-ini.yaml
 
 .smarc-rzg2ul:
   variables:
     CI_BITBAKE_MACHINE: smarc-rzg2ul
     CI_KAS_MACHINE: kas/machine/smarc-rzg2ul.yml
     LAVACLI_IDENTITY: magma
-    FLASH_TEMPLATE: flash-fip.yaml
+    FLASH_TEMPLATE: flash-fip-ini.yaml
 
 .smarc-rzv2l:
   variables:
     CI_BITBAKE_MACHINE: smarc-rzv2l
     CI_KAS_MACHINE: kas/machine/smarc-rzv2l.yml
     LAVACLI_IDENTITY: magma
-    FLASH_TEMPLATE: flash-fip.yaml
+    FLASH_TEMPLATE: flash-fip-ini.yaml
 
 .rzv2h-evk:
   variables:
