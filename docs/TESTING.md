@@ -61,7 +61,6 @@ often. For example:
 
 * Every U-Boot version
 * Every TF-A version
-* The Wayland/Weston display output in the demo image
 
 Over time we hope to enhance CI support further.
 
@@ -116,14 +115,6 @@ The table below details every build combination that is currently run in CI.
 | Scarthgap | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
 | Scarthgap | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname<br>sdk-hello | Yes |
 | Scarthgap | renesas-image-minimal | Renesas BSP v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-demo | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-demo | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-demo | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-demo | LTS v6.18 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-demo | CIP SLTS v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-demo | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-demo | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
-| Scarthgap | renesas-image-demo | Renesas BSP v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2l | uname | Yes |
 | Scarthgap | renesas-image-minimal | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
 | Scarthgap | renesas-image-minimal | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
 | Scarthgap | renesas-image-minimal | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
@@ -133,14 +124,6 @@ The table below details every build combination that is currently run in CI.
 | Scarthgap | renesas-image-minimal | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
 | Scarthgap | renesas-image-minimal (with SDK) | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname<br>sdk-hello | Yes |
 | Scarthgap | renesas-image-minimal | Renesas BSP v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-demo | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-demo | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-demo | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-demo | LTS v6.18 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-demo | CIP SLTS v5.10 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-demo | CIP SLTS v6.1 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-demo | CIP SLTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
-| Scarthgap | renesas-image-demo | Renesas BSP v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2lc | uname | Yes |
 | Scarthgap | renesas-image-minimal | Mainline | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
 | Scarthgap | renesas-image-minimal | LTS v6.6 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |
 | Scarthgap | renesas-image-minimal | LTS v6.12 | Renesas BSP v2024.07 | Renesas BSP v2.10.5 | smarc-rzg2ul | uname | Yes |

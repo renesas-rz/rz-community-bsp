@@ -95,7 +95,7 @@ push-to-github:
   after_script:
     - mkdir -p dependencies
     - |
-      for repo in meta-arm meta-linux-mainline meta-openembedded meta-rz-panfrost poky; do
+      for repo in meta-arm meta-linux-mainline meta-openembedded poky; do
         if [ -d "${repo}" ]; then
           tar czf dependencies/"${repo}".tar.gz "${repo}"
         fi
@@ -512,11 +512,6 @@ push-to-github:
   variables:
     CI_BITBAKE_IMAGE: renesas-image-minimal
     CI_KAS_IMAGE: kas/image/renesas-image-minimal.yml
-
-.renesas-image-demo:
-  variables:
-    CI_BITBAKE_IMAGE: renesas-image-demo
-    CI_KAS_IMAGE: kas/image/renesas-image-demo.yml
 
 .hihope-rzg2h:
   variables:
