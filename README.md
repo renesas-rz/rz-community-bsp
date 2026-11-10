@@ -206,8 +206,8 @@ cd rz-community-bsp
 # Yocto: scarthgap
 # Image: renesas-image-minimal
 # Machine: hihope-rzg2h
-# Linux: linux-renesas v5.10
-./kas-container build kas/yocto/scarthgap.yml:kas/opt/debug.yml:kas/image/renesas-image-minimal.yml:kas/machine/hihope-rzg2h.yml:kas/kernel/renesas-5.10.yml
+# Linux: linux-renesas v6.12
+./kas-container build kas/yocto/scarthgap.yml:kas/opt/debug.yml:kas/image/renesas-image-minimal.yml:kas/machine/hihope-rzg2h.yml:kas/kernel/renesas-6.12.yml
 
 # Yocto: scarthgap
 # Image: renesas-image-minimal

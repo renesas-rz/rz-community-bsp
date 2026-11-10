@@ -193,17 +193,6 @@ choice
 
 	# RZ/V2H is only supported by Renesas v6.12, CIP v6.1, CIP v6.12, LTS v6.18
 	# and Mainline kernels
-	config KERNEL_RENESAS_5.10
-	bool "Renesas v5.10"
-	depends on !FAMILY_V2H
-	help
-		Use the Linux kernel from the Renesas BSP based on CIP SLTS v5.10
-
-	config KAS_INCLUDE_KERNEL_RENESAS_5.10
-	string
-	depends on KERNEL_RENESAS_5.10
-	default "kas/kernel/renesas-5.10.yml"
-
 	config KERNEL_RENESAS_6.12
 	bool "Renesas v6.12"
 	help
