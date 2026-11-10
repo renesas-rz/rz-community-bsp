@@ -191,7 +191,8 @@ choice
 	prompt "Select the Linux kernel version to use"
 	default KERNEL_CIP_6.1
 
-	# RZ/V2H is only supported by CIP v6.1, CIP v6.12, LTS v6.18 and Mainline kernels
+	# RZ/V2H is only supported by Renesas v6.12, CIP v6.1, CIP v6.12, LTS v6.18
+	# and Mainline kernels
 	config KERNEL_RENESAS_5.10
 	bool "Renesas v5.10"
 	depends on !FAMILY_V2H
@@ -202,6 +203,16 @@ choice
 	string
 	depends on KERNEL_RENESAS_5.10
 	default "kas/kernel/renesas-5.10.yml"
+
+	config KERNEL_RENESAS_6.12
+	bool "Renesas v6.12"
+	help
+		Use the Linux kernel from the Renesas BSP based on CIP SLTS v6.12
+
+	config KAS_INCLUDE_KERNEL_RENESAS_6.12
+	string
+	depends on KERNEL_RENESAS_6.12
+	default "kas/kernel/renesas-6.12.yml"
 
 	config KERNEL_CIP_5.10
 	bool "CIP SLTS v5.10"
