@@ -6,7 +6,7 @@ SERIAL_CONSOLES = "115200;ttySC0"
 
 # Linux kernel configuration
 PREFERRED_PROVIDER_virtual/kernel ?= "linux-cip"
-PREFERRED_VERSION_linux-cip ?= "6.1%"
+PREFERRED_VERSION_linux-cip ?= "6.12%"
 KERNEL_IMAGETYPE ?= "Image"
 
 # Yocto Scarthgap has increased OLDEST_KERNEL to 5.15 but we have the option to

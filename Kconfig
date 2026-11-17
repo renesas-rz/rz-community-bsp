@@ -177,7 +177,7 @@ endmenu
 menu "Linux"
 choice
 	prompt "Select the Linux kernel version to use"
-	default KERNEL_CIP_6.1
+	default KERNEL_CIP_6.12
 
 	# RZ/V2H is only supported by Renesas v6.12, CIP v6.1, CIP v6.12, LTS v6.18
 	# and Mainline kernels
