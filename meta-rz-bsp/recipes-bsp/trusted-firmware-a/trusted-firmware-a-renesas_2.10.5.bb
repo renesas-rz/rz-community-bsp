@@ -1,6 +1,9 @@
 require trusted-firmware-a-renesas.inc
 
-COMPATIBLE_MACHINE = "rzv2h-evk"
+# BL2 in RZ BSP v5.0.1 loads the FIP from this SPI flash address
+FIP_FLASH_ADDR = "20000"
+
+COMPATIBLE_MACHINE = "(rzg2h-family|rzg2l-family|rzv2h-family)"
 
 # Based on Renesas RZ BSP v5.0.1 (tag 2.10.5/rz_5.0.1)
 SRCREV_tfa = "d6806e3f0a155ecfe03f8adad188beb4a9194812"

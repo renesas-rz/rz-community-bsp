@@ -27,34 +27,6 @@ build:wrynose:rzv2h-evk:
   extends: [.build-base, .renesas-image-minimal, .wrynose-v2h-family, .rzv2h-evk]
 
 
-build:sdk:wrynose:hihope-rzg2h:
-  extends: [.build-base, .renesas-image-minimal, .build-wrynose, .hihope-rzg2h, .build-sdk]
-
-build:sdk:wrynose:hihope-rzg2m:
-  extends: [.build-base, .renesas-image-minimal, .build-wrynose, .hihope-rzg2m, .build-sdk]
-
-build:sdk:wrynose:hihope-rzg2n:
-  extends: [.build-base, .renesas-image-minimal, .build-wrynose, .hihope-rzg2n, .build-sdk]
-
-build:sdk:wrynose:ek874:
-  extends: [.build-base, .renesas-image-minimal, .build-wrynose, .ek874, .build-sdk]
-
-build:sdk:wrynose:smarc-rzg2l:
-  extends: [.build-base, .renesas-image-minimal, .build-wrynose, .smarc-rzg2l, .build-sdk]
-
-build:sdk:wrynose:smarc-rzg2lc:
-  extends: [.build-base, .renesas-image-minimal, .build-wrynose, .smarc-rzg2lc, .build-sdk]
-
-build:sdk:wrynose:smarc-rzg2ul:
-  extends: [.build-base, .renesas-image-minimal, .build-wrynose, .smarc-rzg2ul, .build-sdk]
-
-build:sdk:wrynose:smarc-rzv2l:
-  extends: [.build-base, .renesas-image-minimal, .build-wrynose, .smarc-rzv2l, .build-sdk]
-
-build:sdk:wrynose:rzv2h-evk:
-  extends: [.build-base, .renesas-image-minimal, .build-wrynose, .rzv2h-evk, .build-sdk]
-
-
 # Test jobs
 test:wrynose:hihope-rzg2h:
   stage: test:wrynose
@@ -62,7 +34,7 @@ test:wrynose:hihope-rzg2h:
   extends: [.test-base, .wrynose, .lava-templates-bootloader, .standard-test-cases, .renesas-image-minimal, .hihope-rzg2h]
   parallel:
     matrix:
-      - BUILD_NAME: [cip-5.10, cip-6.1, cip-6.12, renesas-5.10, lts-6.6, lts-6.12, lts-6.18, mainline]
+      - BUILD_NAME: [cip-5.10, cip-6.1, cip-6.12, renesas-6.12, lts-6.6, lts-6.12, lts-6.18, mainline]
 
 test:wrynose:hihope-rzg2m:
   stage: test:wrynose
@@ -70,7 +42,7 @@ test:wrynose:hihope-rzg2m:
   extends: [.test-base, .wrynose, .lava-templates-bootloader, .standard-test-cases, .renesas-image-minimal, .hihope-rzg2m]
   parallel:
     matrix:
-      - BUILD_NAME: [cip-5.10, cip-6.1, cip-6.12, renesas-5.10, lts-6.6, lts-6.12, lts-6.18, mainline]
+      - BUILD_NAME: [cip-5.10, cip-6.1, cip-6.12, renesas-6.12, lts-6.6, lts-6.12, lts-6.18, mainline]
 
 test:wrynose:hihope-rzg2n:
   stage: test:wrynose
@@ -78,7 +50,7 @@ test:wrynose:hihope-rzg2n:
   extends: [.test-base, .wrynose, .lava-templates-bootloader, .standard-test-cases, .renesas-image-minimal, .hihope-rzg2n]
   parallel:
     matrix:
-      - BUILD_NAME: [cip-5.10, cip-6.1, cip-6.12, renesas-5.10, lts-6.6, lts-6.12, lts-6.18, mainline]
+      - BUILD_NAME: [cip-5.10, cip-6.1, cip-6.12, renesas-6.12, lts-6.6, lts-6.12, lts-6.18, mainline]
 
 test:wrynose:ek874:
   stage: test:wrynose
@@ -86,7 +58,7 @@ test:wrynose:ek874:
   extends: [.test-base, .wrynose, .lava-templates-bootloader, .standard-test-cases, .renesas-image-minimal, .ek874]
   parallel:
     matrix:
-      - BUILD_NAME: [cip-5.10, cip-6.1, cip-6.12, renesas-5.10, lts-6.6, lts-6.12, lts-6.18, mainline]
+      - BUILD_NAME: [cip-5.10, cip-6.1, cip-6.12, renesas-6.12, lts-6.6, lts-6.12, lts-6.18, mainline]
 
 test:wrynose:smarc-rzg2l:
   stage: test:wrynose
@@ -94,7 +66,7 @@ test:wrynose:smarc-rzg2l:
   extends: [.test-base, .wrynose, .lava-templates-bootloader, .standard-test-cases, .renesas-image-minimal, .smarc-rzg2l]
   parallel:
     matrix:
-      - BUILD_NAME: [cip-5.10, cip-6.1, cip-6.12, renesas-5.10, lts-6.6, lts-6.12, lts-6.18, mainline]
+      - BUILD_NAME: [cip-5.10, cip-6.1, cip-6.12, renesas-6.12, lts-6.6, lts-6.12, lts-6.18, mainline]
 
 test:wrynose:smarc-rzg2lc:
   stage: test:wrynose
@@ -102,7 +74,7 @@ test:wrynose:smarc-rzg2lc:
   extends: [.test-base, .wrynose, .lava-templates-bootloader, .standard-test-cases, .renesas-image-minimal, .smarc-rzg2lc]
   parallel:
     matrix:
-      - BUILD_NAME: [cip-5.10, cip-6.1, cip-6.12, renesas-5.10, lts-6.6, lts-6.12, lts-6.18, mainline]
+      - BUILD_NAME: [cip-5.10, cip-6.1, cip-6.12, renesas-6.12, lts-6.6, lts-6.12, lts-6.18, mainline]
 
 test:wrynose:smarc-rzg2ul:
   stage: test:wrynose
@@ -110,7 +82,7 @@ test:wrynose:smarc-rzg2ul:
   extends: [.test-base, .wrynose, .lava-templates-bootloader, .standard-test-cases, .renesas-image-minimal, .smarc-rzg2ul]
   parallel:
     matrix:
-      - BUILD_NAME: [cip-5.10, cip-6.1, cip-6.12, renesas-5.10, lts-6.6, lts-6.12, lts-6.18, mainline]
+      - BUILD_NAME: [cip-5.10, cip-6.1, cip-6.12, renesas-6.12, lts-6.6, lts-6.12, lts-6.18, mainline]
 
 test:wrynose:smarc-rzv2l:
   stage: test:wrynose
@@ -118,7 +90,7 @@ test:wrynose:smarc-rzv2l:
   extends: [.test-base, .wrynose, .lava-templates-bootloader, .standard-test-cases, .renesas-image-minimal, .smarc-rzv2l]
   parallel:
     matrix:
-      - BUILD_NAME: [cip-5.10, cip-6.1, cip-6.12, renesas-5.10, lts-6.6, lts-6.12, lts-6.18, mainline]
+      - BUILD_NAME: [cip-5.10, cip-6.1, cip-6.12, renesas-6.12, lts-6.6, lts-6.12, lts-6.18, mainline]
 
 test:wrynose:rzv2h-evk:
   stage: test:wrynose
@@ -126,68 +98,4 @@ test:wrynose:rzv2h-evk:
   extends: [.test-base, .wrynose, .lava-templates-bootloader, .standard-test-cases, .renesas-image-minimal, .rzv2h-evk]
   parallel:
     matrix:
-      - BUILD_NAME: [cip-6.1, cip-6.12, lts-6.18, mainline]
-
-
-test:sdk:wrynose:hihope-rzg2h:
-  stage: test:wrynose
-  needs: ["build:sdk:wrynose:hihope-rzg2h"]
-  extends: [.test-base-sdk, .wrynose, .lava-templates-bootloader, .sdk-test-cases, .renesas-image-minimal, .hihope-rzg2h]
-  variables:
-    BUILD_NAME: sdk
-
-test:sdk:wrynose:hihope-rzg2m:
-  stage: test:wrynose
-  needs: ["build:sdk:wrynose:hihope-rzg2m"]
-  extends: [.test-base-sdk, .wrynose, .lava-templates-bootloader, .sdk-test-cases, .renesas-image-minimal, .hihope-rzg2m]
-  variables:
-    BUILD_NAME: sdk
-
-test:sdk:wrynose:hihope-rzg2n:
-  stage: test:wrynose
-  needs: ["build:sdk:wrynose:hihope-rzg2n"]
-  extends: [.test-base-sdk, .wrynose, .lava-templates-bootloader, .sdk-test-cases, .renesas-image-minimal, .hihope-rzg2n]
-  variables:
-    BUILD_NAME: sdk
-
-test:sdk:wrynose:ek874:
-  stage: test:wrynose
-  needs: ["build:sdk:wrynose:ek874"]
-  extends: [.test-base-sdk, .wrynose, .lava-templates-bootloader, .sdk-test-cases, .renesas-image-minimal, .ek874]
-  variables:
-    BUILD_NAME: sdk
-
-test:sdk:wrynose:smarc-rzg2l:
-  stage: test:wrynose
-  needs: ["build:sdk:wrynose:smarc-rzg2l"]
-  extends: [.test-base-sdk, .wrynose, .lava-templates-bootloader, .sdk-test-cases, .renesas-image-minimal, .smarc-rzg2l]
-  variables:
-    BUILD_NAME: sdk
-
-test:sdk:wrynose:smarc-rzg2lc:
-  stage: test:wrynose
-  needs: ["build:sdk:wrynose:smarc-rzg2lc"]
-  extends: [.test-base-sdk, .wrynose, .lava-templates-bootloader, .sdk-test-cases, .renesas-image-minimal, .smarc-rzg2lc]
-  variables:
-    BUILD_NAME: sdk
-
-test:sdk:wrynose:smarc-rzg2ul:
-  stage: test:wrynose
-  needs: ["build:sdk:wrynose:smarc-rzg2ul"]
-  extends: [.test-base-sdk, .wrynose, .lava-templates-bootloader, .sdk-test-cases, .renesas-image-minimal, .smarc-rzg2ul]
-  variables:
-    BUILD_NAME: sdk
-
-test:sdk:wrynose:smarc-rzv2l:
-  stage: test:wrynose
-  needs: ["build:sdk:wrynose:smarc-rzv2l"]
-  extends: [.test-base-sdk, .wrynose, .lava-templates-bootloader, .sdk-test-cases, .renesas-image-minimal, .smarc-rzv2l]
-  variables:
-    BUILD_NAME: sdk
-
-test:sdk:wrynose:rzv2h-evk:
-  stage: test:wrynose
-  needs: ["build:sdk:wrynose:rzv2h-evk"]
-  extends: [.test-base-sdk, .wrynose, .lava-templates-bootloader, .sdk-test-cases, .renesas-image-minimal, .rzv2h-evk]
-  variables:
-    BUILD_NAME: sdk
+      - BUILD_NAME: [cip-6.1, cip-6.12, renesas-6.12, lts-6.18, mainline]

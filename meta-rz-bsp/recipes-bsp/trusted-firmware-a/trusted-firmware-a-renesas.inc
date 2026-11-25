@@ -8,6 +8,10 @@ EXTRA_OEMAKE:append = "${TFA_EXTRA_OEMAKE}"
 # Load address of bl2_bp.srec, machines can override it
 BL2_ADJUST_VMA ?= "0x00011E00"
 
+# Flash address of the FIP on SPI flash (hex, no prefix). This must match the
+# location BL2 loads the FIP from, so it is set by the versioned recipe.
+FIP_FLASH_ADDR ?= ""
+
 # Boot parameter destination address and boot mode used by the RZ/V2H bptool
 BL2_BP_DEST ?= "0x08103000"
 BL2_BP_MODE ?= "spi"
@@ -87,8 +91,15 @@ install_bl2_bp_and_fip() {
 	install -m 0644 ${BUILD_DIR}/fip.bin ${D}/firmware/${PN}/fip-${MACHINE}.bin
 }
 
+# Also install the fw.ini used by the Flash Writer automator in the test lab,
+# so that the SPI flash is written at the addresses BL2 expects
 do_install:append:rzg2l-family() {
 	install_bl2_bp_and_fip
+
+	echo "Install fw.ini"
+	printf 'SPI_BL2_RAM=%X\nSPI_BL2_FLASH=0\nSPI_FIP_RAM=0\nSPI_FIP_FLASH=%s\n' \
+		${BL2_ADJUST_VMA} ${FIP_FLASH_ADDR} \
+		> ${D}/firmware/${PN}/fw-${MACHINE}.ini
 }
 
 do_install:append:rzv2h-family() {
@@ -98,6 +109,7 @@ do_install:append:rzv2h-family() {
 FILES:${PN}:append:rzg2l-family = " \
 	/firmware/${PN}/*.srec \
 	/firmware/${PN}/*.bin \
+	/firmware/${PN}/*.ini \
 "
 
 FILES:${PN}:append:rzv2h-family = " \

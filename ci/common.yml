@@ -26,6 +26,8 @@ variables:
   CI_SSTATE_S3_BUCKET: "yocto-sstate"
   AWS_DEFAULT_REGION: "us-east-1"
   AWS_EC2_METADATA_DISABLED: "true"
+  SDK_BUILD_NAME: "cip-6.12"
+  SDK_TMP: sdk-tmp
   # AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY need to be defined in GitLab CI
 
 .sstate-sync-cmd: &sstate_sync_cmd |
@@ -95,7 +97,7 @@ push-to-github:
   after_script:
     - mkdir -p dependencies
     - |
-      for repo in meta-arm meta-linux-mainline meta-openembedded meta-rz-panfrost poky; do
+      for repo in meta-arm meta-linux-mainline meta-openembedded poky; do
         if [ -d "${repo}" ]; then
           tar czf dependencies/"${repo}".tar.gz "${repo}"
         fi
@@ -118,6 +120,7 @@ push-to-github:
     - cp -L build/tmp/deploy/images/${CI_BITBAKE_MACHINE}/${FW} ${BUILD_OUTPUT_DIR} || true
     - cp -L build/tmp/deploy/images/${CI_BITBAKE_MACHINE}/trusted-firmware-a*/${BL2} ${BUILD_OUTPUT_DIR} || true
     - cp -L build/tmp/deploy/images/${CI_BITBAKE_MACHINE}/trusted-firmware-a*/${FIP} ${BUILD_OUTPUT_DIR} || true
+    - cp -L build/tmp/deploy/images/${CI_BITBAKE_MACHINE}/trusted-firmware-a*/${FW_INI} ${BUILD_OUTPUT_DIR} || true
     - cp -L build/tmp/deploy/images/${CI_BITBAKE_MACHINE}/trusted-firmware-a*/${SA0} ${BUILD_OUTPUT_DIR} || true
     - cp -L build/tmp/deploy/images/${CI_BITBAKE_MACHINE}/trusted-firmware-a*/${SA6} ${BUILD_OUTPUT_DIR} || true
     - cp -L build/tmp/deploy/images/${CI_BITBAKE_MACHINE}/trusted-firmware-a*/${BL31} ${BUILD_OUTPUT_DIR} || true
@@ -138,6 +141,26 @@ push-to-github:
     - echo "Uploading test binaries to spl2-build-artifacts-be..."
     - ./mc cp -r --quiet ${BUILD_OUTPUT_DIR_TOP}/${CI_BITBAKE_MACHINE} ${CI_MINIO_ALIAS}/${CI_MINIO_BUCKET}/${UPLOAD_PATH}/
     - 'echo "Download URL: ${CI_MINIO_BROWSER}/${CI_MINIO_BUCKET}/${UPLOAD_PATH}/${CI_BITBAKE_MACHINE}/"'
+
+# Install the SDK that has just been built, use it to compile a test application
+# and add that to the rootfs of the current build for on target testing. The SDK
+# environment is only sourced in a subshell so it doesn't leak into later builds.
+.sdk-hello: &sdk-hello
+    - mkdir -p ${BUILD_OUTPUT_DIR}
+    - cp -r build/tmp/deploy/sdk ${BUILD_OUTPUT_DIR}
+    - rm -rf ${SDK_TMP}
+    - mkdir -p ${SDK_TMP}
+    - sudo chmod +x ${BUILD_OUTPUT_DIR}/sdk/poky-*.sh
+    - ${BUILD_OUTPUT_DIR}/sdk/poky-*.sh -d ${SDK_TMP}/ -y
+    - (. ${SDK_TMP}/environment-setup-* && ${CC} -o ${SDK_TMP}/hello-test scripts/hello.c)
+    - file ${SDK_TMP}/hello-test
+    - cp ${SDK_TMP}/hello-test ${BUILD_OUTPUT_DIR}/
+    - mkdir -p ${SDK_TMP}/rootfs
+    - tar xf ${BUILD_OUTPUT_DIR}/${ROOTFS} -C ${SDK_TMP}/rootfs
+    - cp ${SDK_TMP}/hello-test ${SDK_TMP}/rootfs/usr/bin
+    - (cd ${SDK_TMP}/rootfs && tar czf ../${ROOTFS} *)
+    - cp ${SDK_TMP}/${ROOTFS} ${BUILD_OUTPUT_DIR}
+    - rm -rf ${SDK_TMP}
 
 .build-g2h-family-mainline: &build-g2h-family-mainline
     # kernel: mainline
@@ -194,81 +217,85 @@ push-to-github:
     - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/cip-6.12.yml:kas/u-boot/mainline-2024.10.yml:kas/trusted-firmware-a/mainline-2.10.8.yml
     - export BUILD_NAME="cip-6.12"
     - *copy-output
+    - kas build ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/cip-6.12.yml:kas/u-boot/mainline-2024.10.yml:kas/trusted-firmware-a/mainline-2.10.8.yml --cmd populate_sdk
+    - *sdk-hello
 
-.build-g2h-family-bsp: &build-g2h-family-bsp
-    # kernel: renesas-5.10
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/renesas-5.10.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
-    - export BUILD_NAME="renesas-5.10"
+.build-g2h-family-bsp-612: &build-g2h-family-bsp-612
+    # kernel: renesas-6.12
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/renesas-6.12.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
+    - export BUILD_NAME="renesas-6.12"
     - *copy-output
 
 .build-g2l-family-mainline: &build-g2l-family-mainline
     # Mainline bootloaders do not support this family yet
     # kernel: mainline
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/mainline.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/mainline.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="mainline"
     - *copy-output
 
 .build-g2l-family-lts-66: &build-g2l-family-lts-66
     # Mainline bootloaders do not support this family yet
     # kernel: lts-6.6
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/lts-6.6.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/lts-6.6.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="lts-6.6"
     - *copy-output
 
 .build-g2l-family-lts-612: &build-g2l-family-lts-612
     # Mainline bootloaders do not support this family yet
     # kernel: lts-6.12
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/lts-6.12.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/lts-6.12.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="lts-6.12"
     - *copy-output
 
 .build-g2l-family-lts-618: &build-g2l-family-lts-618
     # Mainline bootloaders do not support this family yet
     # kernel: lts-6.18
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/lts-6.18.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/lts-6.18.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="lts-6.18"
     - *copy-output
 
 .build-g2l-family-cip-510: &build-g2l-family-cip-510
     # kernel: cip-5.10
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/cip-5.10.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/cip-5.10.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="cip-5.10"
     - *copy-output
 
 .build-g2l-family-cip-61: &build-g2l-family-cip-61
     # kernel: cip-6.1
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/cip-6.1.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/cip-6.1.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="cip-6.1"
     - *copy-output
 
 .build-g2l-family-cip-612: &build-g2l-family-cip-612
     # kernel: cip-6.12
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/cip-6.12.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/cip-6.12.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="cip-6.12"
     - *copy-output
+    - kas build ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/cip-6.12.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml --cmd populate_sdk
+    - *sdk-hello
 
-.build-g2l-family-bsp: &build-g2l-family-bsp
-    # kernel: renesas-5.10
-    # u-boot: renesas-2021.10
-    # tf-a: renesas-2.9.0
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/renesas-5.10.yml:kas/u-boot/renesas-2021.10.yml:kas/trusted-firmware-a/renesas-2.9.0.yml
-    - export BUILD_NAME="renesas-5.10"
+.build-g2l-family-bsp-612: &build-g2l-family-bsp-612
+    # kernel: renesas-6.12
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/renesas-6.12.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
+    - export BUILD_NAME="renesas-6.12"
     - *copy-output
 
 .build-v2h-family-mainline: &build-v2h-family-mainline
@@ -294,6 +321,8 @@ push-to-github:
     - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/cip-6.12.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="cip-6.12"
     - *copy-output
+    - kas build ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/cip-6.12.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml --cmd populate_sdk
+    - *sdk-hello
 
 .build-v2h-family-lts-618: &build-v2h-family-lts-618
     # kernel: lts-6.18
@@ -301,6 +330,14 @@ push-to-github:
     # tf-a: renesas-2.10.5
     - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/lts-6.18.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
     - export BUILD_NAME="lts-6.18"
+    - *copy-output
+
+.build-v2h-family-bsp-612: &build-v2h-family-bsp-612
+    # kernel: renesas-6.12
+    # u-boot: renesas-2024.07
+    # tf-a: renesas-2.10.5
+    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}:kas/kernel/renesas-6.12.yml:kas/u-boot/renesas-2024.07.yml:kas/trusted-firmware-a/renesas-2.10.5.yml
+    - export BUILD_NAME="renesas-6.12"
     - *copy-output
 
 .scarthgap:
@@ -323,7 +360,7 @@ push-to-github:
     - *build-g2h-family-cip-510
     - *build-g2h-family-cip-61
     - *build-g2h-family-cip-612
-    - *build-g2h-family-bsp
+    - *build-g2h-family-bsp-612
     - *sstate_sync_cmd
     - *upload-artifacts
 
@@ -337,7 +374,7 @@ push-to-github:
     - *build-g2l-family-cip-510
     - *build-g2l-family-cip-61
     - *build-g2l-family-cip-612
-    - *build-g2l-family-bsp
+    - *build-g2l-family-bsp-612
     - *sstate_sync_cmd
     - *upload-artifacts
 
@@ -348,6 +385,7 @@ push-to-github:
     - *build-v2h-family-cip-61
     - *build-v2h-family-cip-612
     - *build-v2h-family-lts-618
+    - *build-v2h-family-bsp-612
     - *sstate_sync_cmd
     - *upload-artifacts
 
@@ -371,7 +409,7 @@ push-to-github:
     - *build-g2h-family-cip-510
     - *build-g2h-family-cip-61
     - *build-g2h-family-cip-612
-    - *build-g2h-family-bsp
+    - *build-g2h-family-bsp-612
     - *sstate_sync_cmd
     - *upload-artifacts
 
@@ -385,7 +423,7 @@ push-to-github:
     - *build-g2l-family-cip-510
     - *build-g2l-family-cip-61
     - *build-g2l-family-cip-612
-    - *build-g2l-family-bsp
+    - *build-g2l-family-bsp-612
     - *sstate_sync_cmd
     - *upload-artifacts
 
@@ -396,6 +434,7 @@ push-to-github:
     - *build-v2h-family-cip-61
     - *build-v2h-family-cip-612
     - *build-v2h-family-lts-618
+    - *build-v2h-family-bsp-612
     - *sstate_sync_cmd
     - *upload-artifacts
 
@@ -419,7 +458,7 @@ push-to-github:
     - *build-g2h-family-cip-510
     - *build-g2h-family-cip-61
     - *build-g2h-family-cip-612
-    - *build-g2h-family-bsp
+    - *build-g2h-family-bsp-612
     - *sstate_sync_cmd
     - *upload-artifacts
 
@@ -433,7 +472,7 @@ push-to-github:
     - *build-g2l-family-cip-510
     - *build-g2l-family-cip-61
     - *build-g2l-family-cip-612
-    - *build-g2l-family-bsp
+    - *build-g2l-family-bsp-612
     - *sstate_sync_cmd
     - *upload-artifacts
 
@@ -444,56 +483,7 @@ push-to-github:
     - *build-v2h-family-cip-61
     - *build-v2h-family-cip-612
     - *build-v2h-family-lts-618
-    - *sstate_sync_cmd
-    - *upload-artifacts
-
-.build-sdk:
-  rules:
-    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
-      when: manual
-      allow_failure: true
-    - if: $CI_COMMIT_TAG
-    - if: $CI_COMMIT_REF_PROTECTED == "true"
-    - if: $CI_PIPELINE_SOURCE == "web"
-      when: manual
-      allow_failure: true
-  variables:
-    BUILD_NAME: sdk
-    SDK_TMP: sdk-tmp
-  script:
-    # Create SDK
-    # kernel: default
-    # u-boot: default
-    # tf-a: default
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE} --cmd populate_sdk
-    - export BUILD_OUTPUT_DIR=${BUILD_OUTPUT_DIR_TOP}/${CI_BITBAKE_MACHINE}/${CI_BITBAKE_IMAGE}/${BUILD_NAME}
-    - mkdir -p ${BUILD_OUTPUT_DIR}
-    - cp -r build/conf ${BUILD_OUTPUT_DIR}
-    - cp -r build/tmp/deploy/sdk ${BUILD_OUTPUT_DIR}
-    # Create rootfs for testing
-    # kernel: default
-    # u-boot: default
-    # tf-a: default
-    - kas build --update --force-checkout ${CI_KAS_OPTS}:${CI_KAS_YOCTO}:${CI_KAS_IMAGE}:${CI_KAS_MACHINE}
-    - *copy-output
-    # Install SDK
-    - rm -rf ${SDK_TMP}
-    - mkdir -p ${SDK_TMP}
-    - sudo chmod +x ${BUILD_OUTPUT_DIR}/sdk/poky-*.sh
-    - ${BUILD_OUTPUT_DIR}/sdk/poky-*.sh -d ${SDK_TMP}/ -y
-    # Compile test application
-    - source ${SDK_TMP}/environment-setup-*
-    - ${CC} -o ${SDK_TMP}/hello-test scripts/hello.c
-    - file ${SDK_TMP}/hello-test
-    - cp ${SDK_TMP}/hello-test ${BUILD_OUTPUT_DIR}/
-    # Add test application to rootfs for on target testing
-    - mkdir -p ${SDK_TMP}/rootfs
-    - tar xf ${BUILD_OUTPUT_DIR}/${ROOTFS} -C ${SDK_TMP}/rootfs
-    - cp ${SDK_TMP}/hello-test ${SDK_TMP}/rootfs/usr/bin
-    - pushd ${SDK_TMP}/rootfs/
-    - tar czf ../${ROOTFS} *
-    - popd
-    - cp ${SDK_TMP}/${ROOTFS} ${BUILD_OUTPUT_DIR}
+    - *build-v2h-family-bsp-612
     - *sstate_sync_cmd
     - *upload-artifacts
 
@@ -501,11 +491,6 @@ push-to-github:
   variables:
     CI_BITBAKE_IMAGE: renesas-image-minimal
     CI_KAS_IMAGE: kas/image/renesas-image-minimal.yml
-
-.renesas-image-demo:
-  variables:
-    CI_BITBAKE_IMAGE: renesas-image-demo
-    CI_KAS_IMAGE: kas/image/renesas-image-demo.yml
 
 .hihope-rzg2h:
   variables:
@@ -540,28 +525,28 @@ push-to-github:
     CI_BITBAKE_MACHINE: smarc-rzg2l
     CI_KAS_MACHINE: kas/machine/smarc-rzg2l.yml
     LAVACLI_IDENTITY: magma
-    FLASH_TEMPLATE: flash-fip.yaml
+    FLASH_TEMPLATE: flash-fip-ini.yaml
 
 .smarc-rzg2lc:
   variables:
     CI_BITBAKE_MACHINE: smarc-rzg2lc
     CI_KAS_MACHINE: kas/machine/smarc-rzg2lc.yml
     LAVACLI_IDENTITY: magma
-    FLASH_TEMPLATE: flash-fip.yaml
+    FLASH_TEMPLATE: flash-fip-ini.yaml
 
 .smarc-rzg2ul:
   variables:
     CI_BITBAKE_MACHINE: smarc-rzg2ul
     CI_KAS_MACHINE: kas/machine/smarc-rzg2ul.yml
     LAVACLI_IDENTITY: magma
-    FLASH_TEMPLATE: flash-fip.yaml
+    FLASH_TEMPLATE: flash-fip-ini.yaml
 
 .smarc-rzv2l:
   variables:
     CI_BITBAKE_MACHINE: smarc-rzv2l
     CI_KAS_MACHINE: kas/machine/smarc-rzv2l.yml
     LAVACLI_IDENTITY: magma
-    FLASH_TEMPLATE: flash-fip.yaml
+    FLASH_TEMPLATE: flash-fip-ini.yaml
 
 .rzv2h-evk:
   variables:
@@ -582,6 +567,8 @@ push-to-github:
   script:
     - mkdir -p results
     - echo "ROOTFS=${CI_BITBAKE_IMAGE}-${CI_BITBAKE_MACHINE}.tar.gz" >> scripts/lava-env/${CI_BITBAKE_MACHINE}.env
+    # The rootfs of the SDK build also contains the SDK compiled hello-test
+    - if [ "${BUILD_NAME}" = "${SDK_BUILD_NAME}" ]; then TESTS="${TESTS} -t scripts/lava-templates/test-sdk-hello.yaml"; fi
     - scripts/submit-lava-job.sh -i ${LAVACLI_IDENTITY} -d -u spl2-bot -e scripts/lava-env/${CI_BITBAKE_MACHINE}.env -j results -B ${MINIO_DL_URL} ${TEMPLATES} ${TESTS}
   artifacts:
     name: "${CI_JOB_NAME}"
@@ -591,18 +578,6 @@ push-to-github:
       junit: results/results*.xml
     paths:
       - results
-
-.test-base-sdk:
-  rules:
-    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
-      when: manual
-      allow_failure: true
-    - if: $CI_COMMIT_TAG
-    - if: $CI_COMMIT_REF_PROTECTED == "true"
-    - if: $CI_PIPELINE_SOURCE == "web"
-      when: manual
-      allow_failure: true
-  extends: [.test-base]
 
 .lava-templates-standard:
   variables:
@@ -615,7 +590,3 @@ push-to-github:
 .standard-test-cases:
   variables:
     TESTS: "-t scripts/lava-templates/test-uname.yaml"
-
-.sdk-test-cases:
-  variables:
-    TESTS: "-t scripts/lava-templates/test-sdk-hello.yaml"

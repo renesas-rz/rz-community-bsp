@@ -49,7 +49,6 @@ The following layers are only required when certain options are selected:
 | Condition |Name | Layers | Repository | Branch | Revision |
 | --- | --- | --- | --- | --- | --- |
 | Mainline kernel is selected<br>via `kas/kernel/mainline.yml`<br>or `KERNEL_MAINLINE=y` in `kas menu` | meta-linux-mainline | meta-linux-mainline | https://github.com/betafive/meta-linux-mainline | main | HEAD |
-| renesas-image-demo is selected<br>via `kas/image/renesas-image-demo.yml`<br>or `IMAGE_RENESAS_IMAGE_DEMO=y` in `kas menu` | meta-rz-panfrost | meta-rz-panfrost | https://github.com/renesas-rz/meta-rz-panfrost.git | scarthgap | 7ec5305383a3 |
 
 ## Supported Machines
 
@@ -70,18 +69,6 @@ The following layers are only required when certain options are selected:
 | Image Name | Description | Key Features |
 | --- | --- | --- |
 | renesas-image-minimal | Provides a basic BSP image based on Poky's core-image. | Linux kernel<br>U-Boot<br>Trusted-Firmware-A |
-| renesas-image-demo | Provides a more featured image that includes Weston/Wayland with Panfrost support.<br>Supported with Scarthgap only. | Linux kernel<br>U-Boot<br>Trusted-Firmware-A<br>Weston<br>Wayland<br>Panfrost<br>Various debug tools |
-
-### renesas-image-demo Notes
-
-This image is currently only supported for smarc-rzg2l and smarc-rzg2lc using
-Yocto Scarthgap.
-
-If not building using Kas, the following needs to be added to \*local.conf\*:
-
-```bitbake
-DISTRO_FEATURES += " opengl wayland"
-```
 
 ## Linux Kernel Support
 
@@ -206,8 +193,8 @@ cd rz-community-bsp
 # Yocto: scarthgap
 # Image: renesas-image-minimal
 # Machine: hihope-rzg2h
-# Linux: linux-renesas v5.10
-./kas-container build kas/yocto/scarthgap.yml:kas/opt/debug.yml:kas/image/renesas-image-minimal.yml:kas/machine/hihope-rzg2h.yml:kas/kernel/renesas-5.10.yml
+# Linux: linux-renesas v6.12
+./kas-container build kas/yocto/scarthgap.yml:kas/opt/debug.yml:kas/image/renesas-image-minimal.yml:kas/machine/hihope-rzg2h.yml:kas/kernel/renesas-6.12.yml
 
 # Yocto: scarthgap
 # Image: renesas-image-minimal
@@ -219,12 +206,6 @@ cd rz-community-bsp
 # prudent to use --update and --force-checkout to ensure that the dependency
 # repositories are correct
 ./kas-container build --update --force-checkout kas/yocto/scarthgap.yml:kas/opt/debug.yml:kas/image/renesas-image-minimal.yml:kas/machine/hihope-rzg2h.yml:kas/kernel/cip-6.1.yml
-
-# Yocto: wrynose
-# Image: renesas-image-demo
-# Machine: smarc-rzg2l
-# Linux: linux-cip v6.1
-./kas-container build --update --force-checkout kas/yocto/wrynose.yml:kas/opt/debug.yml:kas/image/renesas-image-demo.yml:kas/machine/smarc-rzg2l.yml:kas/kernel/cip-6.1.yml
 ```
 
 ### Building the SDK
