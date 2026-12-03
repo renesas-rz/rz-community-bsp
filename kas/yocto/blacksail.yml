@@ -11,32 +11,32 @@ repos:
       meta-rz-bsp:
   openembedded-core:
     url: https://git.openembedded.org/openembedded-core
-    # yocto-6.1
-    commit: 419c1b0f1ed0e3ce22b1022061f763d007883121
+    # yocto-6.1.1
+    commit: 5b458838c126051c884c8cb5225c7265d1483ea6
     layers:
       meta:
   bitbake:
     url: https://git.openembedded.org/bitbake
-    # yocto-6.1
-    commit: 634f8dede6b9d71b5a6691499fd05a8678b46eae
+    # yocto-6.1.1
+    commit: 7f7ae8cd58993a389adbd130b07ea5de8415d2f9
     layers:
       bitbake: disabled
   meta-yocto:
     url: https://git.yoctoproject.org/meta-yocto
-    # yocto-6.1
-    commit: 43946d08974e61361f6313ae348c5d87c12be934
+    # yocto-6.1.1
+    commit: c5b4882e75c926e44e141efcdb7e3f75945389ab
     layers:
       meta-poky:
   meta-arm:
     url: https://git.yoctoproject.org/meta-arm
     # blacksail HEAD
-    commit: a19f2dba816a211c699cb1318b7dbb818da4e32c
+    commit: 5f432e5ac06f7679a58ae4da5df40e62d8ea3b35
     layers:
       meta-arm-toolchain:
       meta-arm:
   meta-openembedded:
     url: https://git.openembedded.org/meta-openembedded
     # blacksail HEAD
-    commit: ca3cf5fe14bed658890bac643cced054932fcb51
+    commit: a0413b03fe80a66a454e5364768d36cd1fdbeb7e
     layers:
       meta-oe:
