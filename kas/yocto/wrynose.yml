@@ -11,20 +11,20 @@ repos:
       meta-rz-bsp:
   openembedded-core:
     url: https://git.openembedded.org/openembedded-core
-    # yocto-6.0.4
-    commit: 0f03c732a0a2d0506b41b1abe60b3f368b2300dc
+    # yocto-6.0.5
+    commit: 16a03ed6c2db2fa1d7edac4f288a74958a00eb9f
     layers:
       meta:
   bitbake:
     url: https://git.openembedded.org/bitbake
-    # yocto-6.0.4
-    commit: 51fd94a67fa17650a9ff623492005972bbc7d26f
+    # yocto-6.0.5
+    commit: 6e260eb6ab1631607ea414d9ff8ede1155faa5d9
     layers:
       bitbake: disabled
   meta-yocto:
     url: https://git.yoctoproject.org/meta-yocto
-    # yocto-6.0.4
-    commit: 7c25b11156553145fa6b241a2d4f65d94438f804
+    # yocto-6.0.5
+    commit: e941c69844c28fc40c4f149251f7281207525abe
     layers:
       meta-poky:
   meta-arm:
@@ -37,6 +37,6 @@ repos:
   meta-openembedded:
     url: https://git.openembedded.org/meta-openembedded
     # wrynose HEAD
-    commit: f28a144aa0a0ae05ca2ee91e1aef6aa05f6a12db
+    commit: e720cf76b3437f106682805e21e9dfcd0558d6ea
     layers:
       meta-oe:

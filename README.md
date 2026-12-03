@@ -26,11 +26,11 @@ official BSPs provided on [renesas.com](https://renesas.com).
 
 | Name | Layers | Repository | Branch | Revision |
 | --- | --- | --- | --- | --- |
-| bitbake | - | https://git.openembedded.org/bitbake | 2.18 | yocto-6.0.4 |
+| bitbake | - | https://git.openembedded.org/bitbake | 2.18 | yocto-6.0.5 |
 | meta-arm | meta-arm-toolchain<br>meta-arm | https://git.yoctoproject.org/meta-arm | wrynose | 673e8d7c5dcd |
-| meta-openembedded | meta-oe | https://git.openembedded.org/meta-openembedded | wrynose | f28a144aa0a0 |
-| meta-yocto | meta-poky | https://git.yoctoproject.org/meta-yocto | wrynose | yocto-6.0.4 |
-| openembedded-core | meta | https://git.openembedded.org/openembedded-core | wrynose | yocto-6.0.4 |
+| meta-openembedded | meta-oe | https://git.openembedded.org/meta-openembedded | wrynose | e720cf76b343 |
+| meta-yocto | meta-poky | https://git.yoctoproject.org/meta-yocto | wrynose | yocto-6.0.5 |
+| openembedded-core | meta | https://git.openembedded.org/openembedded-core | wrynose | yocto-6.0.5 |
 
 ### Blacksail
 
