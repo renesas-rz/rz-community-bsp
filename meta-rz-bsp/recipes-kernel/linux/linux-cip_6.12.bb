@@ -4,6 +4,6 @@ require linux.inc
 
 KERNEL_URL = "git://gitlab.com/cip-project/cip-kernel/linux-cip.git"
 KBRANCH = "linux-6.12.y-cip"
-SRCREV = "bdc067e0e7b1c5cdc346e9bd6894aec37b252766"
+SRCREV = "89e4cf8b99eda81da3d61ad866b07bf83c03ffc4"
 
-LINUX_VERSION = "6.12.118-cip36"
+LINUX_VERSION = "6.12.120-cip37"
