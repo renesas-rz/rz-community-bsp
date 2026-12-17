@@ -11,8 +11,8 @@ repos:
       meta-rz-bsp:
   poky:
     url: "https://git.yoctoproject.org/git/poky"
-    # yocto-5.0.21
-    commit: 4fb7016a07507683359ebd620f1951fd5ea44bfa
+    # yocto-5.0.22
+    commit: 0096c7084e2bcfb9f136e827a7fe94920744ac6a
     layers:
       meta:
       meta-poky:
@@ -30,6 +30,6 @@ repos:
   meta-openembedded:
     url: https://git.openembedded.org/meta-openembedded
     # scarthgap HEAD
-    commit: 2db6aece32c7f8ebf6015b468e1b4e21de072e3b
+    commit: 4cfdccb464215941c86909ed2539908d6e264adb
     layers:
       meta-oe:
